@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Ash — The Nine-Lantern Duel</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c4 6 8 9 8 15a8 8 0 1 1-16 0c0-6 4-9 8-15z' fill='%23f2762e'/%3E%3Ccircle cx='16' cy='20' r='4' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #120e1e; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif; }
+  #stage { position: relative; }
+  canvas { display: block; border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.7);
+           cursor: pointer; background: #1d1430; }
+  #fallback { color: #f6ead2; text-align: center; padding: 40px; display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="720"
+          aria-label="Ember and Ash, a lantern duelling card game"></canvas>
+  <div id="fallback">Ember &amp; Ash needs a browser with canvas support.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
